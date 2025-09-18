@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "File Saver with Folder Access",
+  "description": "Upload a file and save it directly to a chosen folder",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
